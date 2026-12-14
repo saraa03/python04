@@ -1,0 +1,7 @@
+number1 = float(input("Give me the first number: "))
+number2 = float(input("Give me the second number: "))
+print("Thank you!")
+print(number1 + number2)
+print(number1 - number2)
+print(number1 / number2)
+print(number1 * number2)
